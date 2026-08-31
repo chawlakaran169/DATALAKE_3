@@ -154,6 +154,11 @@ Stores registration templates. The embedding array contains 128 elements.
     "name": "Jane Doe",
     "phone": "9876543210",
     "embedding": [0.0345, -0.0122, ..., 0.0891]
+  },
+  "EMP_ID_102": {
+    "name": "John Smith",
+    "phone": "9876543211",
+    "embedding": [0.0211, -0.0314, ..., 0.0748]
   }
 }
 ```
